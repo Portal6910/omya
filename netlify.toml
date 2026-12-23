@@ -1,3 +1,0 @@
-# Site hazır bir dosya: Netlify dist klasörünü olduğu gibi yayınlar, derleme gerekmez.
-[build]
-  publish = "dist"
