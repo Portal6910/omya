@@ -1,0 +1,4 @@
+# Site tek ve hazır bir dosya: Netlify bu klasörü olduğu gibi yayınlar, derleme gerekmez.
+[build]
+  publish = "."
+  command = ""
